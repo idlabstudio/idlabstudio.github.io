@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="801" height="520" viewBox="0 0 801 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Grafica di riferimento (attualita)">
+<circle id="Ellipse" cx="520" cy="210" r="139" stroke-width="2" stroke="white"/>
+<g id="Freccia">
+<path id="Vector" d="M676 210H742" stroke-width="2" stroke="#E8FF00"/>
+<path id="Vector_2" d="M732 201L743 210L732 219" stroke-width="2" stroke="#E8FF00"/>
+</g>
+<circle id="Ellipse_2" cx="775" cy="140" r="26" fill="#E8FF00"/>
+<circle id="Ellipse_3" cx="775" cy="210" r="26" fill="#E8FF00"/>
+<circle id="Ellipse_4" cx="775" cy="280" r="26" fill="#E8FF00"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="880" height="520" viewBox="0 0 880 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Grafica di riferimento (persone)">
+<g id="Ararat e Piccolo Ararat" clip-path="url(#clip0_0_10)">
+<path id="Vector" d="M360 520L590 220L820 520H360Z" fill="white"/>
+<path id="Vector_2" d="M660 520L780 360L900 520H660Z" fill="white"/>
+</g>
+<circle id="Ellipse" cx="760" cy="110" r="26" fill="#111111"/>
+</g>
+<defs>
+<clipPath id="clip0_0_10">
+<rect width="520" height="320" fill="white" transform="translate(360 200)"/>
+</clipPath>
+</defs>
+</svg>

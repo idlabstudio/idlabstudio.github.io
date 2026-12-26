@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="840" height="520" viewBox="0 0 840 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Grafica di riferimento (riferimenti)">
+<g id="Rombo" clip-path="url(#clip0_0_25)">
+<path id="Vector" d="M580 60L730 210L580 360L430 210L580 60Z" fill="#111111"/>
+</g>
+<circle id="Ellipse" cx="760" cy="150" r="80" fill="#FA36A1"/>
+<rect id="Rectangle" x="700" y="280" width="130" height="130" fill="#E8FF00"/>
+</g>
+<defs>
+<clipPath id="clip0_0_25">
+<rect width="300" height="300" fill="white" transform="translate(430 60)"/>
+</clipPath>
+</defs>
+</svg>
