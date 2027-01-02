@@ -1,0 +1,5 @@
+<svg width="520" height="436" viewBox="360 84 520 436" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><clipPath id="c"><rect x="360" y="84" width="520" height="436"/></clipPath></defs>
+<g clip-path="url(#c)"><path d="M360 520L590 220L820 520H360Z" fill="white"/><path d="M660 520L780 360L900 520H660Z" fill="white"/></g>
+<circle cx="760" cy="110" r="26" fill="#111111"/>
+</svg>

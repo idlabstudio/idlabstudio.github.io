@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1000" height="520" viewBox="0 0 1000 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Grafica di riferimento (metodo)">
+<circle id="Ellipse" cx="470" cy="230" r="10" fill="#111111"/>
+<g id="Freccia">
+<path id="Vector" d="M492 230H548" stroke-width="2" stroke="#111111"/>
+<path id="Vector_2" d="M538 221L549 230L538 239" stroke-width="2" stroke="#111111"/>
+</g>
+<circle id="Ellipse_2" cx="600" cy="230" r="39" stroke-width="2" stroke="#111111"/>
+<g id="Freccia_2">
+<path id="Vector_3" d="M652 230H708" stroke-width="2" stroke="#111111"/>
+<path id="Vector_4" d="M698 221L709 230L698 239" stroke-width="2" stroke="#111111"/>
+</g>
+<circle id="Ellipse_3" cx="860" cy="230" r="140" fill="#111111"/>
+</g>
+</svg>
